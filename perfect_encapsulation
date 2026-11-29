@@ -1,0 +1,50 @@
+import org.w3c.dom.ls.LSOutput;
+
+ class students
+{
+    private int age;
+    private int id;
+    private String name;
+
+    students()
+    {
+        System.out.println("default constructor called");
+    }
+
+    students(int id,int age,String name)
+    {
+        this.id=id;
+        this.age=age;
+        this.name=name;
+    }
+    public int getage()
+    {
+        return this.age;
+    }
+
+    public String getname()
+    {
+        return this.name;
+    }
+    public void setname(String names)
+    {
+        this.name=names;
+    }
+}
+
+public class perfect_encapsulation {
+
+
+        static void main() {
+
+        students student1=new students(10306,24,"aditya");
+        System.out.println(student1.getage());
+            System.out.println(student1.getname());
+            student1.setname("muskan");
+            System.out.println(student1.getname());
+
+    }
+
+}
+
+
