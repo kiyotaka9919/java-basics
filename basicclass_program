@@ -1,0 +1,17 @@
+class Student {
+    int id;
+    String name;
+
+    void display() {
+        System.out.println(id + " " + name);
+    }
+}
+
+public class Program1 {
+    public static void main(String[] args) {
+        Student s1 = new Student();
+        s1.id = 1;
+        s1.name = "Aditya";
+        s1.display();   // 1 Aditya
+    }
+}
