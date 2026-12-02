@@ -2,14 +2,14 @@ public class methodsum
 {
     static void sum(int a,int b)
     {
-        int sum=0;
-        sum=a+b;
-        System.out.println("sum = "+sum);
+        int summ=0;
+        summ=a+b;
+        System.out.println("sum = "+summ);
     }
 
     static void main() {
 
-        sum(4,5);
+        summ(4,5);
 
     }
 }
