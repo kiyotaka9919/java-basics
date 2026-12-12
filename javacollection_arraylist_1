@@ -14,7 +14,8 @@ public class Main
         System.out.println(list);
         list.add(40);
         System.out.println(list);
-        
+        list.remove(0);
+        System.out.println(list);
         
     }
 }
