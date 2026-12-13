@@ -29,7 +29,16 @@ public class Main
 
         list.clear();
         System.out.println(list);
-        Sytem.out.println(list.size());
+        System.out.println(list.size());      //   this will show list size is zero because above we used list.clear()
+
+        Iterator<Integer>iterator=list2.iterator();  //created iterator for list which used to traverse in any java framework colecction or data structures 
+
+        while(iterator.hasnext())   //.hasnext() this check whether we have a next element to move towards if not will return false else true
+{
+
+        System.out.println("element : "+ iterator.next())   //.next() will move to next elemnts and means travel through them
+
+}
 
 
 
